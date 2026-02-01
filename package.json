@@ -1,0 +1,37 @@
+{
+  "name": "ekkosol",
+  "version": "1.0.0",
+  "description": "Solana AI Trading Agent - Automated trading bot with DCA, Swing, and Arbitrage strategies",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "start:dry": "DRY_RUN=true npm run start",
+    "dev": "ts-node src/index.ts",
+    "setup:test": "ts-node scripts/setup-test-wallet.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "solana",
+    "trading",
+    "bot",
+    "defi",
+    "crypto"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "axios": "^1.13.4",
+    "bs58": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "technicalindicators": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
